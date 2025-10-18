@@ -11,7 +11,7 @@ export class Person {
   }
 
   celebrateBirthday() {
-    this.age += 2;
+    this.age += 1;
     return `Happy ${this.age}th birthday, ${this.getFullName()}!`;
   }
 }
